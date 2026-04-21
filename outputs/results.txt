@@ -1,0 +1,28 @@
+TASK 03 - HOG + SVM (OPTIMAL PCA)
+==================================================
+
+PCA SEARCH RESULTS:
+  PCA=200: 73.62% <- BEST
+  PCA=300: 72.50%
+  PCA=400: 71.88%
+  PCA=500: 71.25%
+
+FINAL MODEL:
+  Image Size        : (128, 128)
+  Train Samples     : 2400
+  Test Samples      : 800
+  HOG Features      : 21168
+  Best PCA          : 200 components
+  Variance Retained : 48.2%
+
+ACCURACY            : 73.62%
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+         Cat       0.74      0.72      0.73       400
+         Dog       0.73      0.75      0.74       400
+
+    accuracy                           0.74       800
+   macro avg       0.74      0.74      0.74       800
+weighted avg       0.74      0.74      0.74       800
